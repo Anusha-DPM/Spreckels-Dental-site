@@ -61,66 +61,70 @@ export default function PaymentFinancingSection() {
           </div>
           
           <p className="text-[16px] sm:text-lg text-gray-700 mb-6 sm:mb-8 leading-relaxed">
-            We We offer flexible financing options through <strong>Sunbit, CareCredit, and Cherry</strong>  to help make your dental treatment more affordable and accessible. We encourage you to apply before your appointment. If you have any questions or need assistance, our team is happy to help.
+            We offer flexible financing options through <strong>Sunbit, CareCredit, and Cherry</strong> to help make your dental treatment more affordable and accessible. We encourage you to apply before your appointment. If you have any questions or need assistance, our team is happy to help.
           </p>
 
           {/* Financing Cards */}
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* Sunbit Card */}
-            <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300">
+            <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300 flex flex-col">
               <div className="flex items-center justify-between mb-4">
                 <h4 className="text-[22px] sm:text-xl font-semibold text-gray-900">Sunbit</h4>
-                <div className="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center">
+                <div className="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center shrink-0">
                   <svg className="w-4 h-4 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                   </svg>
                 </div>
               </div>
-              <p className="text-[16px] text-gray-700 mb-4 leading-relaxed">
+              <p className="text-[15px] sm:text-[16px] text-gray-700 mb-4 leading-relaxed flex-grow">
                 Sunbit offers a next-generation, no-fee credit card that can be managed through a powerful mobile app, as well as a point-of-sale lending option available at over 18,000 service locations.
               </p>
-              <a href="https://sunbit.com" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base">
+              <a href="https://sunbit.com" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base mt-auto">
                 Learn more at sunbit.com →
               </a>
             </div>
 
             {/* CareCredit Card */}
-            <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300">
+            <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300 flex flex-col">
               <div className="flex items-center justify-between mb-4">
                 <div className="border-2 border-green-600 rounded px-3 py-1 bg-white">
                   <span className="text-green-600 font-bold">CareCredit</span>
                 </div>
-                <div className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                <div className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center shrink-0">
                   <svg className="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
                   </svg>
                 </div>
               </div>
-              <p className="text-[16px] text-gray-700 mb-4 leading-relaxed">
+              <p className="text-[15px] sm:text-[16px] text-gray-700 mb-4 leading-relaxed flex-grow">
                 CareCredit is here to help you pay for treatments and procedures your insurance doesn't cover. We offer No Interest* financing or low minimum monthly payment options.
               </p>
-              <a href="https://carecredit.com" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base">
+              <a href="https://carecredit.com" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base mt-auto">
                 Apply at carecredit.com →
               </a>
             </div>
-          </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
-          <div className="mt-8 p-6 bg-gray-50 rounded-lg">
-          <div className="inline-block w-fit border-2 border-green-600 rounded px-3 py-1 mb-5 bg-white">
-  <span className="text-green-600 font-bold">Cherry Financing</span>
-</div>
-           
-            <div className="space-y-3 text-gray-700">
-            
-              <p className="text-[16px] leading-relaxed">
-              Cherry offers flexible payment plans to help you receive the dental care you need without the burden of paying the entire treatment cost upfront. With a simple application process, eligible patients can split their treatment costs into manageable monthly payments. Applying does not impact your credit score.
+            {/* Cherry Financing Card */}
+            <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300 flex flex-col">
+              <div className="flex items-center justify-between mb-4">
+                <div className="border-2 border-green-600 rounded px-3 py-1 bg-white">
+                  <span className="text-green-600 font-bold">Cherry Financing</span>
+                </div>
+                <div className="w-8 h-8 bg-rose-100 rounded-full flex items-center justify-center shrink-0">
+                  <svg className="w-4 h-4 text-[#441018]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
+                  </svg>
+                </div>
+              </div>
+              <p className="text-[15px] sm:text-[16px] text-gray-700 mb-4 leading-relaxed flex-grow">
+                Cherry offers flexible payment plans to help you receive the dental care you need without the burden of paying the entire treatment cost upfront. With a simple application process, eligible patients can split their treatment costs into manageable monthly payments. Applying does not impact your credit score.
               </p>
-             <br></br>
-              <a href="#" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base">
-              Apply for Cherry Financing →
-              </a>
-              <p>Payment plans are subject to approval and eligibility.</p>
+              <div className="mt-auto space-y-2">
+                <a href="https://pay.withcherry.com/spreckels-park-dental" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base inline-block">
+                  Apply for Cherry Financing →
+                </a>
+                <p className="text-xs text-gray-500">Payment plans are subject to approval and eligibility.</p>
+              </div>
             </div>
           </div>
 
@@ -135,7 +139,6 @@ export default function PaymentFinancingSection() {
                 Now you don't have to worry about saving up for the procedures you want and need. With CareCredit, the decision's in your hands to get what you want, when you want it.
               </p>
             </div>
-          </div>
           </div>
         </motion.div>
 
