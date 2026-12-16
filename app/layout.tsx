@@ -82,8 +82,8 @@ export default function RootLayout({
                 floatingEstimator: {
                   position: "bottom-right",
                   offset: {
-                    x: "20px",
-                    y: "20px"
+                    x: "0px",
+                    y: "0px"
                   },
                   zIndex: 9999,
                   ctaFontFamily: "Montserrat",
