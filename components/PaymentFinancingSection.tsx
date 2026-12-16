@@ -66,23 +66,56 @@ export default function PaymentFinancingSection() {
 
           {/* Financing Cards */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {/* Sunbit Card */}
-            <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300 flex flex-col">
+{/* Cherry Financing Card */}
+<div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300 flex flex-col">
               <div className="flex items-center justify-between mb-4">
-                <h4 className="text-[22px] sm:text-xl font-semibold text-gray-900">Sunbit</h4>
-                <div className="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center shrink-0">
-                  <svg className="w-4 h-4 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                <div className="border-2 border-green-600 rounded px-3 py-1 bg-white">
+                  <span className="text-green-600 font-bold">Cherry Financing</span>
+                </div>
+                <div className="w-8 h-8 bg-rose-100 rounded-full flex items-center justify-center shrink-0">
+                  <svg className="w-4 h-4 text-[#441018]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
                   </svg>
                 </div>
               </div>
               <p className="text-[15px] sm:text-[16px] text-gray-700 mb-4 leading-relaxed flex-grow">
-                Sunbit offers a next-generation, no-fee credit card that can be managed through a powerful mobile app, as well as a point-of-sale lending option available at over 18,000 service locations.
+                Cherry offers flexible payment plans to help you receive the dental care you need without the burden of paying the entire treatment cost upfront. With a simple application process, eligible patients can split their treatment costs into manageable monthly payments. Applying does not impact your credit score.
               </p>
-              <a href="https://sunbit.com" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base mt-auto">
-                Learn more at sunbit.com →
-              </a>
+              <div className="mt-auto space-y-2">
+                <a href="https://withcherry.com/" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base inline-block">
+                  Apply for Cherry Financing →
+                </a>
+                <p className="text-xs text-gray-500">Payment plans are subject to approval and eligibility.</p>
+              </div>
             </div>
+
+            {/* Sunbit Card */}
+            <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300 flex flex-col">
+  <div className="flex items-center justify-between mb-4">
+    <h4 className="text-[22px] sm:text-xl font-semibold text-gray-900">
+      Sunbit
+    </h4>
+
+    <div className="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center shrink-0">
+      <span className="text-purple-600 text-lg font-semibold">$</span>
+    </div>
+  </div>
+
+  <p className="text-[15px] sm:text-[16px] text-gray-700 mb-4 leading-relaxed flex-grow">
+    Sunbit offers a next-generation, no-fee credit card that can be managed
+    through a powerful mobile app, as well as a point-of-sale lending option
+    available at over 18,000 service locations.
+  </p>
+
+  <a
+    href="https://sunbit.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base mt-auto"
+  >
+    Learn more at sunbit.com →
+  </a>
+</div>
 
             {/* CareCredit Card */}
             <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300 flex flex-col">
@@ -104,28 +137,7 @@ export default function PaymentFinancingSection() {
               </a>
             </div>
 
-            {/* Cherry Financing Card */}
-            <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300 flex flex-col">
-              <div className="flex items-center justify-between mb-4">
-                <div className="border-2 border-green-600 rounded px-3 py-1 bg-white">
-                  <span className="text-green-600 font-bold">Cherry Financing</span>
-                </div>
-                <div className="w-8 h-8 bg-rose-100 rounded-full flex items-center justify-center shrink-0">
-                  <svg className="w-4 h-4 text-[#441018]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
-                  </svg>
-                </div>
-              </div>
-              <p className="text-[15px] sm:text-[16px] text-gray-700 mb-4 leading-relaxed flex-grow">
-                Cherry offers flexible payment plans to help you receive the dental care you need without the burden of paying the entire treatment cost upfront. With a simple application process, eligible patients can split their treatment costs into manageable monthly payments. Applying does not impact your credit score.
-              </p>
-              <div className="mt-auto space-y-2">
-                <a href="https://pay.withcherry.com/spreckels-park-dental" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base inline-block">
-                  Apply for Cherry Financing →
-                </a>
-                <p className="text-xs text-gray-500">Payment plans are subject to approval and eligibility.</p>
-              </div>
-            </div>
+            
           </div>
 
           {/* Additional CareCredit Info */}
