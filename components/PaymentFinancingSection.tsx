@@ -105,6 +105,27 @@ export default function PaymentFinancingSection() {
             </div>
           </div>
 
+          <div className="grid md:grid-cols-2 gap-8">
+          <div className="mt-8 p-6 bg-gray-50 rounded-lg">
+          <div className="inline-block w-fit border-2 border-green-600 rounded px-3 py-1 mb-5 bg-white">
+  <span className="text-green-600 font-bold">Cherry Financing</span>
+</div>
+           
+            <div className="space-y-3 text-gray-700">
+            
+              <p className="text-[16px] leading-relaxed">
+              Get the dental care you need with flexible payment options through Cherry. At Spreckels Park Dental, we offer Cherry financing to help make dental treatments more affordable and manageable.
+              </p>
+              <p className="text-[16px] leading-relaxed">
+              Cherry allows eligible patients to split their treatment costs into manageable monthly payments through a simple application process. Applying does not impact your credit score.
+              </p><br></br>
+              <a href="#" target="_blank" rel="noopener noreferrer" className="text-[#441018] hover:underline font-medium text-[15px] sm:text-base">
+              Apply for Cherry Financing →
+              </a>
+              <p>Payment plans are subject to approval and eligibility.</p>
+            </div>
+          </div>
+
           {/* Additional CareCredit Info */}
           <div className="mt-8 p-6 bg-gray-50 rounded-lg">
             <h4 className="text-[22px] sm:text-xl font-semibold text-gray-900 mb-3">More About CareCredit</h4>
@@ -116,6 +137,7 @@ export default function PaymentFinancingSection() {
                 Now you don't have to worry about saving up for the procedures you want and need. With CareCredit, the decision's in your hands to get what you want, when you want it.
               </p>
             </div>
+          </div>
           </div>
         </motion.div>
 
