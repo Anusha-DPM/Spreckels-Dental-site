@@ -92,9 +92,10 @@ export default function PaymentFinancingSection() {
             {/* Sunbit Card */}
             <div className="border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow duration-300 flex flex-col">
   <div className="flex items-center justify-between mb-4">
-    <h4 className="text-[22px] sm:text-xl font-semibold text-gray-900">
-      Sunbit
-    </h4>
+   
+    <div className="border-2 border-green-600 rounded px-3 py-1 bg-white">
+                  <span className="text-green-600 font-bold">Sunbit</span>
+                </div>
 
     <div className="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center shrink-0">
       <span className="text-purple-600 text-lg font-semibold">$</span>
